@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-11-05T22:37:48Z",
+  "updatedAt": "2026-11-28T22:15:30Z",
   "days": [
+    {
+      "date": "2026-11-28",
+      "version": "1.4.0",
+      "changes": [
+        {
+          "type": "feature",
+          "text": "Athene now lives in the Mac menu bar \u2014 open Dashboard, notes, settings, mute the mic, and start recording without opening the panel"
+        },
+        {
+          "type": "feature",
+          "text": "Mute or unmute your Mac microphone from the menu bar (\u2325M), with a system-style mute overlay"
+        },
+        {
+          "type": "feature",
+          "text": "Move a note into Todos (and the other way around) from the message actions"
+        },
+        {
+          "type": "feature",
+          "text": "Approve a captured link in one click, with a clearer hover toolbar and dividers"
+        },
+        {
+          "type": "feature",
+          "text": "Share or copy meeting recordings and captured media from the bubble"
+        },
+        {
+          "type": "feature",
+          "text": "Expand the note composer when you need more room to write"
+        },
+        {
+          "type": "feature",
+          "text": "Notes support basic Markdown formatting"
+        },
+        {
+          "type": "feature",
+          "text": "Starting a recording asks for confirmation first, so you don\u2019t start one by accident"
+        },
+        {
+          "type": "improvement",
+          "text": "Chat loading feels clearer with an updated loading indicator"
+        },
+        {
+          "type": "improvement",
+          "text": "Onboarding and Meet controls look cleaner, including a mic-with-waves record icon"
+        },
+        {
+          "type": "improvement",
+          "text": "Home shortcuts list now includes Mute Mic (\u2325M) and Start Recording (\u2325R)"
+        },
+        {
+          "type": "fix",
+          "text": "Link review and move-to-note flows are more reliable, including dark text on the move sheet"
+        }
+      ]
+    },
     {
       "date": "2026-11-05",
       "version": "1.2.2",
