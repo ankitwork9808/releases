@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-11-28T22:15:30Z",
+  "updatedAt": "2026-11-29T22:05:50Z",
   "days": [
+    {
+      "date": "2026-11-29",
+      "version": "1.5.0",
+      "changes": [
+        {
+          "type": "feature",
+          "text": "Ask now searches by meaning, not just exact words, and looks back across weeks and months of your captures, notes, and meetings"
+        },
+        {
+          "type": "feature",
+          "text": "Create todos right from chat \u2014 say \u201cadd a todo to send the mail tomorrow\u201d and it lands in your list"
+        },
+        {
+          "type": "improvement",
+          "text": "Athene backs up your data automatically before an update and shows an upgrade screen while your library is updated"
+        },
+        {
+          "type": "fix",
+          "text": "Chat no longer adds a source line to every answer \u2014 sources show up only when you ask or when they matter"
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "version": "1.4.0",
