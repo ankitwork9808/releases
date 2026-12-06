@@ -1,6 +1,52 @@
 {
-  "updatedAt": "2026-11-29T22:05:50Z",
+  "updatedAt": "2026-12-06T22:31:12Z",
   "days": [
+    {
+      "date": "2026-12-06",
+      "version": "1.5.1",
+      "changes": [
+        {
+          "type": "feature",
+          "text": "Clipboard has its own page \u2014 open it from the clipboard icon in the sidebar, separate from your notes"
+        },
+        {
+          "type": "feature",
+          "text": "Built-in Files tab in Clipboard: browse folders, star favorites, preview, copy, share, and move files to Trash"
+        },
+        {
+          "type": "feature",
+          "text": "Preview images, videos, PDFs, and text files in a bottom sheet without leaving Athene"
+        },
+        {
+          "type": "feature",
+          "text": "Compress and convert images (JPEG, PNG, WebP) \u2014 TinyPNG-style PNG compression with the same visual quality, saved as a new copy"
+        },
+        {
+          "type": "feature",
+          "text": "Drag images, videos, and files from Clipboard and Files straight into Finder or any app, with a thumbnail under the cursor"
+        },
+        {
+          "type": "feature",
+          "text": "Filter Clipboard and Files by type: Text, Image, Video, Audio, PDF, Docs, Excel, or File"
+        },
+        {
+          "type": "improvement",
+          "text": "Re-copying an old item moves it to the bottom of your clipboard history"
+        },
+        {
+          "type": "improvement",
+          "text": "Click the Note, Chat, or Meet tab again to start a new one"
+        },
+        {
+          "type": "improvement",
+          "text": "Clicking a clipboard image or file opens the in-app preview instead of another app"
+        },
+        {
+          "type": "fix",
+          "text": "Choosing a type filter no longer closes the Clipboard search or hides the panel"
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "version": "1.5.0",

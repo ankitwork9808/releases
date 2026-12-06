@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "notes": "Athene 1.5.0",
-  "pub_date": "2026-11-29T22:05:50Z",
+  "version": "1.5.1",
+  "notes": "Athene 1.5.1",
+  "pub_date": "2026-12-06T22:31:12Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWlUU2ZDa0RVWlo5RXhVaVZrd284Y3QyRTlTUS9wM1lGUllWck1vODlNNDlWTHlpd0JXeGxQNzlyN2ZHS05pV1JjWkNBU1VtWnkyK05rSkI1QXdCcHo2TTNTN2tmckFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTg5OTA0CWZpbGU6QXRoZW5lLmFwcC50YXIuZ3oKRWVHV0FkUUNWaklCdEV3dVIyZ0hoVEp3ZVRGejZERGw3ditGdjduT1BNdy9nL01Odmgwd3NEcVJQMzJyc3c0QWtSR0oyTnA2MW1mRElsOW8xMUV5RGc9PQo=",
-      "url": "https://raw.githubusercontent.com/ankitwork9808/releases/main/athene/1.5.0/download/Athene.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTUWlUU2ZDa0RVWlk5R0d4eDdRRDBRVE5CUGZkT1FZODNsaTUrR0ZzeUpCRnFEb0IrM2dJbXZBR29NcWVNMUExL1hxUVd1Z2pxWG8zVjB5UDhQcmRpSmVxWTBPSnhnZGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk1MzE3CWZpbGU6QXRoZW5lLmFwcC50YXIuZ3oKbDMyZkcwTmZnbStEekk3WmhyRTcyZzEzMUczaUlaVzJRb3JkNUlMNWcrU2UvbTVFMFZWZTgwcmJuTGpSSjY3aXc0Snc4c3FDSjBNck1xM0pZQ1ovQ2c9PQo=",
+      "url": "https://raw.githubusercontent.com/ankitwork9808/releases/main/athene/1.5.1/download/Athene.app.tar.gz"
     }
   }
 }
