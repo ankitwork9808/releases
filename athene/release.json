@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-06T22:31:12Z",
+  "updatedAt": "2026-12-08T22:36:42Z",
   "days": [
+    {
+      "date": "2026-12-08",
+      "version": "1.5.2",
+      "changes": [
+        {
+          "type": "feature",
+          "text": "Empty Chat, Todo, and Meet screens show recent threads (same chips as Notes); Ask suggestion prompts removed"
+        },
+        {
+          "type": "feature",
+          "text": "Clipboard keeps list scroll when closing/reopening instead of jumping to the bottom"
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "version": "1.5.1",
